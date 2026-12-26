@@ -1,0 +1,12 @@
+{
+  "name": "maneuvermargin-functions",
+  "private": true,
+  "main": "lib/functions/src/index.js",
+  "engines": { "node": "22" },
+  "scripts": { "build": "tsc -p tsconfig.json", "serve": "npm run build && firebase emulators:start --only functions,firestore", "deploy": "npm run build && firebase deploy --only functions" },
+  "dependencies": {
+    "firebase-admin": "^13.6.0",
+    "firebase-functions": "^6.4.0"
+  },
+  "devDependencies": { "typescript": "^5.8.3" }
+}
